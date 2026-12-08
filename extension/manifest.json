@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "3wa Character Encoding",
+  "version": "0.1.4",
+  "minimum_chrome_version": "129",
+  "description": "右鍵切換目前分頁的網頁文字編碼。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "24": "icons/icon24.png",
+      "32": "icons/icon32.png"
+    },
+    "default_title": "3wa Character Encoding - Local text viewer"
+  },
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.mjs",
+    "type": "module"
+  }
+}
